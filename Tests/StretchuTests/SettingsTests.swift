@@ -6,7 +6,7 @@ import XCTest
 final class UserSettingsTests: XCTestCase {
     func testDefaultSettings() {
         let r = UserSettings()
-        XCTAssertEqual(r.workMinutes, 25)
+        XCTAssertEqual(r.workMinutes, 45)
         XCTAssertEqual(r.step1Seconds, 30)
         XCTAssertEqual(r.step2Seconds, 30)
         XCTAssertEqual(r.snoozeMinutes, 5)
@@ -84,7 +84,7 @@ final class SchedulerSettingsTests: XCTestCase {
     func testBreakDurationsAreTheSettingsOnes() {
         var r = UserSettings(); r.step1Seconds = 10; r.step2Seconds = 15
         scheduler.apply(r.config)
-        run(25 * 60)
+        run(r.workMinutes * 60)
         scheduler.start()
         XCTAssertEqual(scheduler.remaining, 10, accuracy: 0.001)
         run(10)
@@ -95,7 +95,7 @@ final class SchedulerSettingsTests: XCTestCase {
     func testTheSnoozeFollowsTheSetting() {
         var r = UserSettings(); r.snoozeMinutes = 8
         scheduler.apply(r.config)
-        run(25 * 60)
+        run(r.workMinutes * 60)
         XCTAssertTrue(scheduler.snooze())
         XCTAssertEqual(scheduler.remaining, 8 * 60, accuracy: 0.001)
     }

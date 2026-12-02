@@ -179,7 +179,7 @@
 "setup.start" = "Commencer";
 "setup.done" = "Terminer";
 "setup.welcome.title" = "Bienvenue dans Stretchu";
-"setup.welcome.body" = "Toutes les 25 minutes, une pause guidée de moins d'une minute. Ton Pokémon gagne de l'XP à chaque pause.";
+"setup.welcome.body" = "Toutes les 45 minutes, une pause guidée de moins d'une minute. Ton Pokémon gagne de l'XP à chaque pause.";
 "setup.language" = "Langue";
 "setup.language.mac" = "langue du Mac";
 "setup.language.note" = "Modifiable à tout moment dans Réglages.";

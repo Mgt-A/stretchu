@@ -5,7 +5,7 @@
 <h1 align="center">Stretchu</h1>
 
 <p align="center">
-  <b>A break every 25 minutes. A Pokémon that grows with every one of them.</b><br>
+  <b>A break every 45 minutes. A Pokémon that grows with every one of them.</b><br>
   A macOS menu bar app for people who sit all day.
 </p>
 
@@ -15,7 +15,7 @@
   <img src="docs/images/hall-of-fame.png" width="32%" alt="The Hall of Fame: past cycles and the 151-slot Pokédex">
 </p>
 
-- **Guided breaks.** Every 25 minutes: stand up, look far away, then a 30-second gentle stretch with
+- **Guided breaks.** Every 45 minutes: stand up, look far away, then a 30-second gentle stretch with
   pictures. Nothing to click during the first step, you can keep typing.
 - **Never in a meeting.** If your microphone or camera is in use, Stretchu waits. It never listens
   or records.
@@ -59,7 +59,7 @@ Once per Mac:
 
 | When | What happens |
 | --- | --- |
-| 25 min of activity | The wake-up panel shows under the icon: Let's go / Later · 5 min (twice) / Skip |
+| 45 min of activity (adjustable) | The wake-up panel shows under the icon: Let's go / Later · 5 min (twice) / Skip |
 | Step 1 | 30 s: stand up, take a sip of water, look 6 m or more away. Nothing to click, you can keep typing |
 | Step 2 | 30 s exercise: Done / Hurts (hidden for good) / Another one |
 | Meeting | Mic or camera in use: everything waits for the end of the meeting, the streak is safe |
