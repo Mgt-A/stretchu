@@ -1,20 +1,20 @@
 import Foundation
 
-/// Adjustable durations. Defaults: 25 min of work, 30 s for step 1, 30 s for step 2, 5 min of snooze.
+/// Adjustable durations. Defaults: 45 min of work, 30 s for step 1, 30 s for step 2, 5 min of snooze.
 struct UserSettings: Codable, Equatable {
     static let workRange = 5...90
     static let step1Range = 10...120
     static let step2Range = 15...180
     static let snoozeRange = 1...30
 
-    var workMinutes = 25
+    var workMinutes = 45
     var step1Seconds = 30
     var step2Seconds = 30
     var snoozeMinutes = 5
     /// The hours and days Stretchu is awake.
     var schedule = ActiveSchedule()
 
-    init(workMinutes: Int = 25, step1Seconds: Int = 30, step2Seconds: Int = 30, snoozeMinutes: Int = 5,
+    init(workMinutes: Int = 45, step1Seconds: Int = 30, step2Seconds: Int = 30, snoozeMinutes: Int = 5,
          schedule: ActiveSchedule = ActiveSchedule()) {
         self.schedule = schedule
         self.workMinutes = workMinutes
@@ -40,7 +40,7 @@ struct UserSettings: Codable, Equatable {
         let c = try decoder.container(keyedBy: CodingKeys.self)
         let old = try decoder.container(keyedBy: LegacyKeys.self)
         workMinutes = try c.decodeIfPresent(Int.self, forKey: .workMinutes)
-            ?? old.decodeIfPresent(Int.self, forKey: .workMinutes) ?? 25
+            ?? old.decodeIfPresent(Int.self, forKey: .workMinutes) ?? 45
         step1Seconds = try c.decodeIfPresent(Int.self, forKey: .step1Seconds)
             ?? old.decodeIfPresent(Int.self, forKey: .step1Seconds) ?? 30
         step2Seconds = try c.decodeIfPresent(Int.self, forKey: .step2Seconds)

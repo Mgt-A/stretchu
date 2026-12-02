@@ -23,7 +23,7 @@ scheduler, the progression, the streak, the cycles, the state migration. Views o
 
 ### Key rules
 
-- **Breaks.** After 25 minutes of activity: wake-up, a 30 s warm-up, a 30 s exercise. "Later"
+- **Breaks.** After 45 minutes of activity (adjustable): wake-up, a 30 s warm-up, a 30 s exercise. "Later"
   postpones by 5 minutes (twice at most). "Skip" loses the break. Idle for 5 minutes or a locked
   screen pauses the timer. A meeting (microphone or camera in use, read without any permission)
   holds every panel back until it ends.

@@ -179,7 +179,7 @@
 "setup.start" = "Start";
 "setup.done" = "Done";
 "setup.welcome.title" = "Welcome to Stretchu";
-"setup.welcome.body" = "Every 25 minutes, a guided break of under a minute. Your Pokémon earns XP with every break.";
+"setup.welcome.body" = "Every 45 minutes, a guided break of under a minute. Your Pokémon earns XP with every break.";
 "setup.language" = "Language";
 "setup.language.mac" = "Mac language";
 "setup.language.note" = "You can change it any time in Settings.";

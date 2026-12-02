@@ -46,7 +46,7 @@ struct PauseScheduler {
     private(set) var isDeferred = false
     /// Time elapsed in the current phase (active time only for `.work`).
     private var elapsed: TimeInterval = 0
-    /// Target length of the current work block: 25 min, or 5 min after a snooze.
+    /// Target length of the current work block: the configured work length, or the snooze after a snooze.
     private var workTarget: TimeInterval
     private var lastTick: Date
     let calendar: Calendar
