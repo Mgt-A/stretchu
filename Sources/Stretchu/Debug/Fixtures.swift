@@ -37,6 +37,12 @@ enum Fixtures {
         return g
     }
 
+    private static func candyDemo() -> GameState {
+        var g = state(xp: 422_500, streak: 40, breaks: 5)
+        g.candies = 2
+        return g
+    }
+
     static let all: [Fixture] = [
         // Old-format files (n³ curve, no lines): they load as the Pikachu line, XP migrated
         // (level and fraction of level kept). The values below are what the migration gives.
@@ -45,6 +51,7 @@ enum Fixtures {
         Fixture(name: "lv33-x2", description: tr("fixture.lv33"), state: state(xp: 108_900, streak: 1, breaks: 1)),
         Fixture(name: "lv65-x5", description: tr("fixture.lv65"), state: state(xp: 422_500, streak: 40, breaks: 5)),
         Fixture(name: "lv99-streak39", description: tr("fixture.lv99"), state: state(xp: 999_665, streak: 39, breaks: 4)),
+        Fixture(name: "candy-demo", description: tr("fixture.candy"), state: candyDemo()),
         // Current format, with a line.
         Fixture(name: "pikachu-lv49-almost", description: tr("fixture.pikachuLv49"),
                 state: state(xp: 249_999, streak: 5, breaks: 2, pokemon: CurrentPokemon(lineId: "pikachu"))),

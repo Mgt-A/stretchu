@@ -165,6 +165,7 @@
 "fixture.lv32" = "Niveau 32, 1 XP avant le niveau 33";
 "fixture.lv33" = "Niveau 33, série 1 (×2)";
 "fixture.lv65" = "Niveau 65, série 40 (×5)";
+"fixture.candy" = "Niveau 65, 2 bonbons";
 "fixture.pikachuLv49" = "Pikachu niveau 49, 1 XP avant Raichu";
 "fixture.charmanderLv32" = "Salamèche niveau 32, 1 XP avant Reptincel";
 "fixture.eeveeLv49" = "Évoli niveau 49, 1 XP avant les pierres";
