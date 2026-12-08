@@ -5,25 +5,17 @@
     "Side_Neck_Stretch": {
       "name": "Inclinaison de la nuque",
       "steps": [
-        "Épaules relâchées, incline doucement l'oreille vers l'épaule.",
-        "Sans tirer sur la tête : le poids de la tête suffit.",
-        "Respire lentement, change de côté à mi-temps."
+        "Épaules relâchées, incline l'oreille vers l'épaule.",
+        "Pose la main sur le côté de la tête et tire très doucement.",
+        "Reste 15 s, respire, change de côté."
       ]
     },
     "Chin_To_Chest_Stretch": {
       "name": "Menton vers la poitrine",
       "steps": [
-        "Assis ou debout, dos droit, épaules relâchées.",
-        "Descends lentement le menton vers la poitrine jusqu'à sentir l'arrière de la nuque s'allonger.",
-        "Respire 15 s, puis relève la tête lentement."
-      ]
-    },
-    "Looking_At_Ceiling": {
-      "name": "Regard vers le plafond",
-      "steps": [
-        "Debout, mains posées dans le bas du dos.",
-        "Lève le menton et regarde vers le haut, lentement, aussi loin que c'est confortable.",
-        "Reste quelques respirations, puis ramène le regard devant toi."
+        "Assis droit, doigts entrelacés derrière la tête, coudes vers l'avant.",
+        "Amène lentement le menton vers la poitrine avec les mains, sans tirer fort.",
+        "Reste 20 s, puis relève la tête lentement."
       ]
     },
     "Shoulder_Circles": {
@@ -98,14 +90,6 @@
         "Bouge lentement avec le souffle : inspire en ouvrant, expire en refermant."
       ]
     },
-    "Seated_Overhead_Stretch": {
-      "name": "Grandir assis",
-      "steps": [
-        "Assis droit sur une chaise, doigts entrelacés.",
-        "Tourne les paumes vers le plafond et étire-toi vers le haut, épaules basses.",
-        "Respire lentement 15 s et relâche."
-      ]
-    },
     "Upward_Stretch": {
       "name": "Grandir vers le plafond",
       "steps": [
@@ -117,33 +101,33 @@
     "Standing_Lateral_Stretch": {
       "name": "Inclinaison latérale debout",
       "steps": [
-        "Debout, pieds écartés largeur de hanches, un bras tendu au-dessus de la tête.",
-        "Penche-toi lentement du côté opposé en allongeant tout le flanc.",
+        "Debout, une main sur la hanche, l'autre derrière la tête, coude vers le haut.",
+        "Penche lentement le buste du côté de la main posée sur la hanche.",
         "Reste 15 s, puis change de côté."
       ]
     },
     "Spinal_Stretch": {
       "name": "Torsion assise",
       "steps": [
-        "Assis droit sur une chaise, pieds à plat, une main sur le dossier.",
-        "Tourne lentement la poitrine d'un côté, les deux hanches restent sur la chaise.",
-        "Reste 15 s en respirant lentement, puis tourne de l'autre côté."
+        "Assis sur une chaise, pieds à plat, doigts entrelacés derrière la tête.",
+        "Tourne le buste d'un côté, puis penche-toi, coude vers l'intérieur du genou.",
+        "Remonte lentement, puis change de côté."
       ]
     },
     "Chair_Lower_Back_Stretch": {
       "name": "Bas du dos assis",
       "steps": [
-        "Assis sur une chaise, pieds à plat, genoux écartés.",
-        "Laisse la tête et le buste descendre entre les genoux, bras relâchés.",
-        "Respire lentement 15 s, puis remonte vertèbre par vertèbre."
+        "Assis droit sur une chaise, lève un bras au-dessus de la tête.",
+        "Penche-toi du côté opposé en tenant la chaise de l'autre main.",
+        "Reste 15 s, puis change de côté."
       ]
     },
     "Middle_Back_Stretch": {
       "name": "Milieu du dos",
       "steps": [
-        "Assis ou debout, joins les mains devant toi à hauteur de poitrine.",
-        "Arrondis le haut du dos et pousse les mains devant jusqu'à sentir la zone entre les omoplates.",
-        "Respire lentement 15 s, puis relâche."
+        "Debout, pieds écartés largeur d'épaules, mains sur les hanches.",
+        "Tourne le buste à partir de la taille jusqu'à sentir un étirement léger.",
+        "Reste 15 s, puis tourne de l'autre côté."
       ]
     },
     "Standing_Pelvic_Tilt": {
@@ -165,8 +149,8 @@
     "Side_Wrist_Pull": {
       "name": "Poignet tiré sur le côté",
       "steps": [
-        "Debout, attrape un poignet avec l'autre main devant toi.",
-        "Tire doucement ce poignet sur le côté en descendant, pour allonger le bras et le côté de la nuque.",
+        "Debout, croise un bras devant toi et tiens son poignet à hauteur de hanche.",
+        "Tends lentement le bras et monte-le à hauteur d'épaule en tirant doucement.",
         "Reste 15 s, puis change de côté."
       ]
     },
@@ -202,14 +186,6 @@
         "Respire dans le haut du dos 15 s, puis relâche."
       ]
     },
-    "Standing_Gastrocnemius_Calf_Stretch": {
-      "name": "Mollet debout",
-      "steps": [
-        "Debout face à un mur, un pied en arrière, talon au sol, jambe tendue.",
-        "Penche-toi vers l'avant jusqu'à sentir le mollet arrière.",
-        "Reste 15 s, respire, change de jambe."
-      ]
-    },
     "Overhead_Stretch": {
       "name": "Grandir bras entrelacés",
       "steps": [
@@ -221,9 +197,9 @@
     "Dynamic_Back_Stretch": {
       "name": "Dos en mouvement",
       "steps": [
-        "Debout, pieds écartés largeur de hanches, bras relâchés.",
-        "Balance doucement les bras en croix devant la poitrine puis ouvre-les, en tournant un peu le haut du corps.",
-        "Garde un mouvement petit et fluide, respire normalement."
+        "Debout, pieds écartés largeur d'épaules, bras tendus.",
+        "Balance les bras vers le haut devant toi, un peu plus haut à chaque fois, jusqu'au-dessus de la tête.",
+        "Fais 5 à 10 balancements lents en respirant normalement."
       ]
     }
   }

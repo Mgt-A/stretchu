@@ -11,9 +11,9 @@
       "id": "Side_Neck_Stretch",
       "name": "Side Neck Stretch",
       "steps": [
-        "Keep your shoulders relaxed and tilt one ear gently toward the shoulder.",
-        "Don't pull on your head: its own weight is enough.",
-        "Breathe slowly and switch sides halfway through."
+        "Keep your shoulders relaxed and tilt one ear toward the shoulder.",
+        "Rest your hand on the side of your head and pull very gently.",
+        "Hold for 15 seconds, breathe, switch sides."
       ],
       "category": "stretching",
       "level": "beginner",
@@ -32,9 +32,9 @@
       "id": "Chin_To_Chest_Stretch",
       "name": "Chin to Chest Stretch",
       "steps": [
-        "Sit or stand tall, shoulders relaxed.",
-        "Lower your chin slowly toward your chest until you feel the back of the neck lengthen.",
-        "Breathe for 15 seconds, then lift your head back up slowly."
+        "Sit tall and interlace your fingers behind your head, elbows forward.",
+        "Let your hands guide your chin slowly down to your chest, without pulling hard.",
+        "Hold for 20 seconds, then lift your head back up slowly."
       ],
       "category": "stretching",
       "level": "beginner",
@@ -44,27 +44,6 @@
       "images": [
         "Chin_To_Chest_Stretch/0.jpg",
         "Chin_To_Chest_Stretch/1.jpg"
-      ],
-      "durationSeconds": 30,
-      "unilateral": false,
-      "origin": "free-exercise-db"
-    },
-    {
-      "id": "Looking_At_Ceiling",
-      "name": "Looking at the Ceiling",
-      "steps": [
-        "Stand tall with your hands resting on your lower back.",
-        "Lift your chin and look up slowly, as far as feels comfortable.",
-        "Hold for a few breaths, then lower your gaze back to the front."
-      ],
-      "category": "stretching",
-      "level": "beginner",
-      "primaryMuscles": [
-        "quadriceps"
-      ],
-      "images": [
-        "Looking_At_Ceiling/0.jpg",
-        "Looking_At_Ceiling/1.jpg"
       ],
       "durationSeconds": 30,
       "unilateral": false,
@@ -260,27 +239,6 @@
       "origin": "free-exercise-db"
     },
     {
-      "id": "Seated_Overhead_Stretch",
-      "name": "Seated Overhead Stretch",
-      "steps": [
-        "Sit tall on a chair and interlace your fingers.",
-        "Turn your palms to the ceiling and reach up, shoulders down.",
-        "Breathe slowly for 15 seconds and release."
-      ],
-      "category": "stretching",
-      "level": "beginner",
-      "primaryMuscles": [
-        "abdominals"
-      ],
-      "images": [
-        "Seated_Overhead_Stretch/0.jpg",
-        "Seated_Overhead_Stretch/1.jpg"
-      ],
-      "durationSeconds": 30,
-      "unilateral": false,
-      "origin": "free-exercise-db"
-    },
-    {
       "id": "Upward_Stretch",
       "name": "Reach for the Ceiling",
       "steps": [
@@ -305,8 +263,8 @@
       "id": "Standing_Lateral_Stretch",
       "name": "Standing Side Bend",
       "steps": [
-        "Stand tall with feet hip-width apart and one arm reaching overhead.",
-        "Lean slowly to the opposite side, lengthening the whole side of the body.",
+        "Stand with one hand on your hip and the other behind your head, elbow up.",
+        "Lean your upper body slowly toward the hand on the hip.",
         "Hold for 15 seconds, then switch sides."
       ],
       "category": "stretching",
@@ -326,9 +284,9 @@
       "id": "Spinal_Stretch",
       "name": "Seated Spinal Twist",
       "steps": [
-        "Sit tall on a chair, feet flat, and hold the back of the seat or the backrest.",
-        "Turn your chest slowly to one side, keeping both hips on the chair.",
-        "Hold for 15 seconds, breathing slowly, then turn to the other side."
+        "Sit on a chair, feet flat, fingers interlaced behind your head.",
+        "Turn your upper body to one side, then lean forward, elbow toward the inside of the knee.",
+        "Come back up slowly, then switch sides."
       ],
       "category": "stretching",
       "level": "beginner",
@@ -347,9 +305,9 @@
       "id": "Chair_Lower_Back_Stretch",
       "name": "Seated Lower Back Stretch",
       "steps": [
-        "Sit on a chair with your feet flat, knees apart.",
-        "Let your head and chest fold forward between your knees, arms hanging.",
-        "Breathe slowly for 15 seconds, then roll back up one vertebra at a time."
+        "Sit tall on a chair and raise one arm above your head.",
+        "Bend to the opposite side, holding the chair with your other hand.",
+        "Hold for 15 seconds, then switch sides."
       ],
       "category": "stretching",
       "level": "beginner",
@@ -368,9 +326,9 @@
       "id": "Middle_Back_Stretch",
       "name": "Middle Back Stretch",
       "steps": [
-        "Sit or stand and clasp your hands in front of you at chest height.",
-        "Round the upper back and push the hands away until you feel the area between the shoulder blades.",
-        "Breathe slowly for 15 seconds, then release."
+        "Stand with feet shoulder-width apart and your hands on your hips.",
+        "Twist at the waist until you feel a gentle stretch.",
+        "Hold for 15 seconds, then twist to the other side."
       ],
       "category": "stretching",
       "level": "beginner",
@@ -431,8 +389,8 @@
       "id": "Side_Wrist_Pull",
       "name": "Side Wrist Pull",
       "steps": [
-        "Stand tall and clasp one wrist with the other hand in front of you.",
-        "Gently pull that wrist across and down to the side, lengthening the arm and the side of the neck.",
+        "Standing, cross one arm in front of you and hold its wrist at hip height.",
+        "Slowly straighten the arm and raise it to shoulder height, pulling gently.",
         "Hold for 15 seconds, then switch sides."
       ],
       "category": "stretching",
@@ -533,27 +491,6 @@
       "origin": "free-exercise-db"
     },
     {
-      "id": "Standing_Gastrocnemius_Calf_Stretch",
-      "name": "Standing Calf Stretch",
-      "steps": [
-        "Stand facing a wall, one foot back with the heel on the floor and the leg straight.",
-        "Lean forward until you feel the back calf stretch.",
-        "Hold for 15 seconds, breathe, switch legs."
-      ],
-      "category": "stretching",
-      "level": "beginner",
-      "primaryMuscles": [
-        "calves"
-      ],
-      "images": [
-        "Standing_Gastrocnemius_Calf_Stretch/0.jpg",
-        "Standing_Gastrocnemius_Calf_Stretch/1.jpg"
-      ],
-      "durationSeconds": 30,
-      "unilateral": true,
-      "origin": "free-exercise-db"
-    },
-    {
       "id": "Overhead_Stretch",
       "name": "Interlaced Overhead Stretch",
       "steps": [
@@ -578,9 +515,9 @@
       "id": "Dynamic_Back_Stretch",
       "name": "Dynamic Back Stretch",
       "steps": [
-        "Stand with feet hip-width apart and arms hanging loosely.",
-        "Swing the arms gently across the chest and back out again, turning the upper body a little.",
-        "Keep the movement small and smooth, and breathe normally."
+        "Stand with feet shoulder-width apart, arms straight.",
+        "Swing your arms up in front of you, a little higher each time, until they are overhead.",
+        "Do 5 to 10 slow swings and breathe normally."
       ],
       "category": "stretching",
       "level": "beginner",

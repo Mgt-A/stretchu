@@ -21,7 +21,7 @@ final class StateTransferTests: XCTestCase {
     private func richState() throws -> GameState {
         let data = try Data(contentsOf: fixturesDir.appendingPathComponent("hall-of-fame-4-cycles.json"))
         var game = try StateStore.decoder.decode(GameState.self, from: data)
-        game.streak = Streak(count: 7, breaksToday: 2, currentDay: TestCalendar.calendar.startOfDay(for: TestCalendar.monday))
+        game.streak = Streak(count: 7, breaksToday: 2, currentDay: Calendar.current.startOfDay(for: Date()))  // AppModel syncs on the real clock
         return game
     }
 
